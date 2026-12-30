@@ -1,7 +1,5 @@
-# 원본 PDF와 규칙 본문 텍스트는 올리지 않는다 (01 노트북으로 다시 만들 수 있음)
-KBO_야구규칙/*.pdf
-output/text/
-output/discretion_contexts.csv
-output/2019_old_numbers.csv
+# 977MB: GitHub의 파일당 100MB 제한 초과
+KBO_game_data/kbo_game_content_data_10y_compiled.dta
 .ipynb_checkpoints/
 __pycache__/
+~$*

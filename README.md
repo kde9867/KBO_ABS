@@ -15,9 +15,11 @@
 ## 실행
 
 1. `pip install -r requirements.txt`
-2. [KBO 자료실](https://www.koreabaseball.com/kbo/board/ebook/ebookpublication.aspx)에서 받은 규칙집을 `KBO_야구규칙/2012_야구규칙.pdf` … `2025_야구규칙.pdf`로 저장한다. PDF는 저장소에 없다.
+2. 규칙집 PDF는 `KBO_야구규칙/`에 있다. 자료 설명은 `README.txt`를 본다.
 3. 01 → 02 → 03 → 04 → 04b 순서로 실행한다. 결과는 `output/`에 저장된다.
 
 ## 주의
 
 원본 노트북이 사라져 연구노트의 설명과 수치를 기준으로 다시 작성한 코드다. 텍스트 지표는 연구노트와 거의 같지만, 평균 가지 수와 6단계 이상 항목 수는 차이가 있다. 자세한 비교는 `04_구조_분석`에 있다.
+
+`KBO_game_data/kbo_game_content_data_10y_compiled.dta`(977MB)는 GitHub 용량 제한 때문에 저장소에 없다. 위 노트북에서는 쓰지 않는다.
